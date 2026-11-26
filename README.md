@@ -40,7 +40,7 @@ block
 | Repo | What it shows |
 |---|---|
 | [kattakath/skills](https://github.com/kattakath/skills) | Claude Code plugins and skills — agent tooling, guardrails, MCP |
-| [kattakath/ircc-whatsapp-bot](https://github.com/kattakath/ircc-whatsapp-bot) | Corrective RAG (LangGraph + pgvector) answering only from official sources |
+| [kattakath/ircc-whatsapp-bot](https://github.com/kattakath/ircc-whatsapp-bot) | Corrective RAG (LangGraph + Cloudflare AI Search) answering only from official sources |
 | [kattakath/nix-config](https://github.com/kattakath/nix-config) | Fleet infrastructure as code — CI gates, terranix, secrets, observability |
 | [kattakath/.github](https://github.com/kattakath/.github) | Shared CI landing system — one required gate, merge queue, reusable workflows |
 
